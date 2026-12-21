@@ -1,0 +1,49 @@
+{
+  "acs": "ACS 5-year 2019-2023",
+  "tracts_total": 160,
+  "tracts_used": 159,
+  "tracts_dropped": [
+    "56021980801"
+  ],
+  "households": 238176,
+  "statewide_no_broadband_pct": 10.9,
+  "households_without_broadband": 26001,
+  "tracts_unreliable_cv_over_30pct": 107,
+  "moran_I": 0.112,
+  "moran_p_sim": 0.0156,
+  "permutations": 9999,
+  "lisa_counts": {
+    "Not significant": 137,
+    "Low-Low": 7,
+    "Low-High": 6,
+    "High-High": 6,
+    "High-Low": 3
+  },
+  "hotspot_counts": {
+    "Not significant": 137,
+    "Hot spot": 12,
+    "Cold spot": 10
+  },
+  "high_high_also_hotspot": 6,
+  "relationships": {
+    "Median household income": {
+      "spearman_rho": -0.463,
+      "p": 7.9e-10,
+      "n": 159
+    },
+    "Population density": {
+      "spearman_rho": -0.185,
+      "p": 0.019,
+      "n": 159
+    },
+    "Share without a computer": {
+      "spearman_rho": 0.554,
+      "p": 3.4e-14,
+      "n": 159
+    }
+  },
+  "gap_range_pct": [
+    0.0,
+    56.9
+  ]
+}
